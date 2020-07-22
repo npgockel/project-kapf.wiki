@@ -6,9 +6,9 @@ When the team was pitching ideas, Ken Williams had a particular challenge with h
 We hope to continue the development of this application for the foreseeable future.
 
 ## User Story
-**As** a parent
-**I** want to able to log information about my child
-**So** that I can easily share with my babysitter/parents/child-caretaker information about my child.
+**As** a parent <br/>
+**I** want to able to log information about my child <br/>
+**So** that I can easily share with my babysitter/parents/child-caretaker information about my child. <br/>
 
 
 # Process
