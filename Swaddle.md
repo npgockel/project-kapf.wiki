@@ -46,4 +46,4 @@ We hope to continue the development of this application for the foreseeable futu
 
 # Acknowledgements
 ## Thanks DAB
-Many thanks to our instructors, [David Lovett (@davidevanlovett)](https://github.com/davidevanlovett), [Anthony Demott (@java152001)](https://github.com/java152001), and [Brock McElroy (@brxck)](https://github.com/brxck)
+Many thanks to our instructors, [David Lovett (@davidevanlovett)](https://github.com/davidevanlovett), [Anthony Demott (@java152001)](https://github.com/java152001), and [Brock McElroy (@brxck)](https://github.com/brxck), for their tireless efforts to help our team and our entire Coding Bootcamp cohort.  This project, and every aspect of the bootcamp, could not be possible without their dedication to our success and understanding.  True gentlemen and scholars.
