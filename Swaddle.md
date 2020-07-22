@@ -45,4 +45,5 @@ We hope to continue the development of this application for the foreseeable futu
 # Future Development
 
 # Acknowledgements
-## Thanks DAB (David, Anthony, and Brock)
+## Thanks DAB
+Many thanks to our instructors, [David Lovett (@davidevanlovett)](https://github.com/davidevanlovett), [Anthony Demott (@java152001)](https://github.com/java152001), and [Brock McElroy (@brxck)](https://github.com/brxck)
